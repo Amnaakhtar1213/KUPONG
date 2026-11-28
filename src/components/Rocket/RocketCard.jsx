@@ -1,7 +1,10 @@
 import React from 'react'
 import { useEffect, useState } from "react";
+import { useNavigate } from 'react-router-dom';
 
 const RocketCard = ({ setCart, product }) => {
+  const navigate = useNavigate()
+  
   function addToCart() {
     setCart((currentCart) => {
       const existing = currentCart.find((item) => item.id === product.id);
@@ -27,6 +30,7 @@ useEffect(() => {
 
 
   return (
+    <div  onClick={() => navigate(`/products/${product.id}`)}>
     <article className="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
       <div className="relative bg-gray-100">
         <img
@@ -94,6 +98,7 @@ useEffect(() => {
 </button>
       </div>
     </article>
+    </div>
   );
 };
 

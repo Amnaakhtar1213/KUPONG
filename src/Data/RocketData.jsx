@@ -16,7 +16,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 1284,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/769749/pexels-photo-769749.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -53,7 +53,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 763,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/297933/pexels-photo-297933.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -90,7 +90,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 532,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -127,7 +127,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 421,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -169,7 +169,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 2145,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -206,7 +206,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 874,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -242,7 +242,7 @@ const RocketDeliveryData = [
     rating: 4.5,
     reviews: 621,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/19090/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -283,7 +283,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1842,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -320,7 +320,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 1365,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/267394/pexels-photo-267394.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -358,7 +358,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 923,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1279107/pexels-photo-1279107.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/63703/pexels-photo-63703.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -395,7 +395,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 742,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/4526414/pexels-photo-4526414.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/4219861/pexels-photo-4219861.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -437,7 +437,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 654,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/2115257/pexels-photo-2115257.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -474,7 +474,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 918,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/394565/pexels-photo-394565.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -510,7 +510,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 485,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/5082568/pexels-photo-5082568.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/4195325/pexels-photo-4195325.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -550,7 +550,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 2451,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/7796464/pexels-photo-7796464.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/5938357/pexels-photo-5938357.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -585,7 +585,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1742,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/3737579/pexels-photo-3737579.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -620,7 +620,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 934,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/images/goods_img/20230904/3527937/3527937_17823447080809_big.jpg?w=39"
     ],
 
@@ -658,7 +658,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1128,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/6416553/pexels-photo-6416553.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -694,7 +694,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 865,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/3768126/pexels-photo-3768126.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1342529/pexels-photo-1342529.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -730,7 +730,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 514,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/116910/pexels-photo-116910.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -771,7 +771,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 1287,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/images/goods_img/20260519/6509754/6509754_17793438292800_500.jpg?w=780"
     ],
 
@@ -805,7 +805,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 642,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/164837/pexels-photo-164837.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/2079249/pexels-photo-2079249.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -841,7 +841,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 438,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/3933020/pexels-photo-3933020.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -882,7 +882,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 923,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/46174/strawberries-berries-fruit-freshness-46174.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/89778/strawberries-frisch-ripe-sweet-89778.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -918,7 +918,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1876,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1295572/pexels-photo-1295572.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1295573/pexels-photo-1295573.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -953,7 +953,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 735,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/230477/pexels-photo-230477.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -994,7 +994,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 1104,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1546003/pexels-photo-1546003.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -1031,7 +1031,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 584,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/2079450/pexels-photo-2079450.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -1067,7 +1067,7 @@ const RocketDeliveryData = [
     rating: 4.6,
     reviews: 712,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/global_images/goods_img/20240216/3876972/3876972_17744250011241_500.jpg?w=780"
     ],
 
@@ -1107,7 +1107,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 634,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -1142,7 +1142,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 891,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/733857/pexels-photo-733857.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/261949/pexels-photo-261949.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -1177,7 +1177,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1432,
 
-    images: [
+    image: [
       "https://images.pexels.com/photos/1592788/pexels-photo-1592788.jpeg?auto=compress&cs=tinysrgb&w=800",
       "https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=800"
     ],
@@ -1211,7 +1211,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 642,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/images/goods_img/20231006/3608715/3608715_17496017030039_big.jpg?w=390"
     ],
 
@@ -1245,7 +1245,7 @@ const RocketDeliveryData = [
     rating: 4.7,
     reviews: 1432,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/global_images/goods_img/20250225/4832984/4832984_17610362664133_big.jpg?w=390"
     ],
 
@@ -1278,7 +1278,7 @@ const RocketDeliveryData = [
     rating: 4.8,
     reviews: 421,
 
-    images: [
+    image: [
       "https://image.msscdn.net/thumbnails/images/goods_img/20250416/5033794/5033794_17458000455041_big.jpg?w=780"
     ],
 

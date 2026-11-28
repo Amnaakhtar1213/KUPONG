@@ -31,6 +31,7 @@ import techProductsData from "../../Data/Tech";
 import fruitData from "../../Data/Todays";
 import ToysData from "../../Data/ToysData";
 import womensCollectionData from "../../Data/WomenData";
+import RocketDeliveryData from "../../Data/RocketData";
 
 
 
@@ -65,7 +66,8 @@ const ProductDetailPage = ({setCart}) => {
     ...techProductsData,
     ...fruitData,
     ...ToysData,
-    ...womensCollectionData
+    ...womensCollectionData,
+    ...RocketDeliveryData
 
   ]
 
