@@ -26,8 +26,8 @@ const CartCard = ({product, setCart, cart}) => {
         {/* Product Image */}
         <div className="h-28 w-28 shrink-0 overflow-hidden rounded-md bg-gray-100">
           <img
-            src={product.image}
-            alt={product.name}
+             src={product.image || product.images?.[0]}
+            alt={product.title || product.name || "Product"}
             className="h-full w-full object-cover"
           />
         </div>
